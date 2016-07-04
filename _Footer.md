@@ -1,0 +1,1 @@
+tal rules are created by placing three or more hyphens, asterisks or underscores on a line by themselves. Spaces are allowed between the 
